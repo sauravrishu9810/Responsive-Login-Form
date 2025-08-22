@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container{
+    width:100%;
+    height:100vh;
+    background: linear-gradient(to right bottom , rgb(215, 205, 212),rgb(22, 76, 95));
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.form-box{
+    max-width:400px;
+    background-color: aliceblue;
+    width: 50%;
+    border-radius: 12px;
+    padding:20px 28px 20px 28px;
+    margin : 0px 20px 0px 20px;
+}
+
+.form-box header {
+    text-align: center;
+    color: rgb(25, 25, 98);
+    margin-top: 20px;
+}
+
+.form-box form {
+    margin-block: 30px; /* margin btw vertical columns*/
+    text-align: center;
+}
+
+input{
+    width: 100%;
+    padding:18px 16px;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background-color: rgb(208, 199, 199);
+    font-size: 15px;
+    margin: 12px 0;
+    color: rgb(25, 25, 98);
+    
+}
+
+button{
+    width: 100%;
+    padding: 18px 16px;
+    border-radius: 4px;
+    background-color: rgb(208, 199, 199);
+    border: none;
+    font-size: 15px;
+    margin-top:1rem;
+    background-color: rgb(95, 95, 225);
+    color: aliceblue;
+}
+
+button:hover{
+    background-color: rgb(22, 206, 12);
+}
+
+a{
+    text-decoration: none;
+    color: rgb(85, 78, 78);
+    font-weight: 700;
+    font-size:15px;
+}
+
+.pass:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    padding-inline:15px;
+    color: blue;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+}
+
+.links img{
+    max-height: 30px;
+    margin-top: 30px;
+    margin-inline: 15px;
+}
+
+.para{
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.signup{
+    padding-left:5px;
+    color: rgb(64, 64, 121);
+}
+
+.signup:hover{
+    color: rgb(32, 58, 234);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.texta{
+    display: none;
+}
+
+.number{
+    display: none;
+}
+
+
+/* CSS Responsiveness */
+
+@media screen and (max-width:700px){
+    .form-box{
+        width: 100%;
+    }
+}
+
+
+
